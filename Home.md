@@ -1,2 +1,4 @@
 # Welcome to the Vlassroom 2 wiki!
-**Currently, there is no functionality available for modding and such, but it is a planned feature. **
+IMPORTANT: Currently, there is no way to mod/change Vlassroom, other than editing the source, but we are working on it!
+
+Here, I will put useful things to know about modding, adding/removing functionality. 
